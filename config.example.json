@@ -1,0 +1,21 @@
+{
+  "name": "AI Radar",
+  "audience": "an indie AI / software builder",
+  "topic": "AI engineering, LLMs, agents, and developer tooling",
+  "output_language": "English",
+  "interests": [
+    "new LLM models, releases, and pricing changes",
+    "AI agents, MCP servers, RAG, and orchestration frameworks",
+    "notable new open-source developer tools and repos",
+    "security relevant to web/AI stacks (CVEs, supply chain)",
+    "business / monetization patterns for small software shops"
+  ],
+  "sources": {
+    "hackernews": true,
+    "hackernews_limit": 15,
+    "reddit_subreddits": ["artificial", "LocalLLaMA", "programming"],
+    "reddit_per": 5,
+    "github_query": "AI agent OR MCP server OR LLM",
+    "github_limit": 10
+  }
+}
